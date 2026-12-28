@@ -1,7 +1,7 @@
 {
   "name": "Panel de proyectos",
   "short_name": "Panel",
-  "description": "Organización de proyectos del equipo",
+  "description": "Mis proyectos, de un vistazo",
   "lang": "es-MX",
   "start_url": "./",
   "scope": "./",
