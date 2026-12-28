@@ -1,7 +1,7 @@
 /* Service worker del panel: la página siempre se pide nueva (red primero) y, sin internet, se usa la guardada.
    Solo guarda archivos de este mismo sitio; la página publicada va cifrada.
    Si cambias los iconos o este archivo, sube el número de CACHE. */
-const CACHE = 'panel-v4';
+const CACHE = 'panel-v5';
 const BASE = ['./', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png', 'icono-maskable-512.png', 'apple-touch-icon.png'];
 const RAIZ = new URL('./', self.location).pathname, FIJOS = new Set(BASE.slice(1).map(f => RAIZ + f));
 const guardar = (clave, res) => { const copia = res.clone(); return caches.open(CACHE).then(c => c.put(clave, copia)).catch(() => {}); };
